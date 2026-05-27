@@ -1,0 +1,15 @@
+:root {
+  --primary: #fefce8;      /* light yellow */
+  --secondary: #fffbeb;    /* cream white */
+  --accent: #f59e0b;       /* amber */
+  --accent2: #ec4899;      /* pink */
+  --accent3: #8b5cf6;      /* purple */
+  --dark: #1f2937;         /* dark gray */
+  --light: #fef3c7;        /* light yellow */
+  --white: #ffffff;
+  --border: #fcd34d;       /* golden yellow */
+
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(245, 158, 11, 0.15);
+  --shadow-light: 0 5px 15px rgba(0, 0, 0, 0.08);
+}

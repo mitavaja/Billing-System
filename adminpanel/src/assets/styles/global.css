@@ -1,0 +1,151 @@
+@import "./variables.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  background: linear-gradient(135deg, #fefce8 0%, #fffbeb 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  margin: 0;
+}
+
+.card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 2px solid var(--border);
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(245, 158, 11, 0.2);
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3);
+}
+
+.btn {
+  background: linear-gradient(135deg, var(--accent) 0%, #f97316 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(245, 158, 11, 0.1);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(239, 68, 68, 0.1);
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(139, 92, 246, 0.1);
+}
+
+input, textarea {
+  padding: 12px 15px;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  outline: none;
+  font-size: 14px;
+  background: #fffbeb;
+  color: var(--text);
+  transition: all 0.3s ease;
+  font-family: inherit;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--accent);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+}
+
+h1, h2, h3 {
+  color: var(--text);
+  margin: 0 0 15px 0;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 32px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table thead {
+  background: linear-gradient(135deg, var(--accent) 0%, #f97316 100%);
+  color: white;
+}
+
+table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  border: none;
+}
+
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+table tbody tr:hover {
+  background: #fef3c7;
+}
+
+p {
+  margin: 8px 0;
+  line-height: 1.6;
+}

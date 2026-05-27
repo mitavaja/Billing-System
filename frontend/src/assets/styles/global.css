@@ -1,0 +1,149 @@
+@import "./variables.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  background: linear-gradient(135deg, #fefce8 0%, #fffbeb 100%);
+  color: var(--dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  margin: 0;
+}
+
+.card {
+  background: var(--white);
+  padding: 25px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 2px solid var(--border);
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(245, 158, 11, 0.2);
+}
+
+input, textarea {
+  padding: 12px 15px;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  outline: none;
+  font-size: 14px;
+  background: var(--secondary);
+  color: var(--dark);
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--accent);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+}
+
+input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+button {
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  border: none;
+  outline: none;
+  background: linear-gradient(135deg, var(--accent) 0%, #f97316 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: var(--shadow-light);
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+h1, h2, h3 {
+  color: var(--dark);
+  margin: 0 0 15px 0;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 32px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table thead {
+  background: linear-gradient(135deg, var(--accent) 0%, #f97316 100%);
+  color: white;
+}
+
+table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  border: none;
+}
+
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+table tbody tr:hover {
+  background: var(--light);
+}
+
+p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
